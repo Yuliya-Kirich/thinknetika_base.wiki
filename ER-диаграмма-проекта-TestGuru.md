@@ -1,1 +1,1 @@
-![ER-диаграмма проекта TestGuru](ibb.co/P6WG30q)
+![ER-диаграмма проекта TestGuru](https://github.com/Yuliya-Kirich/thinknetika_base/blob/master/Screenshot%20from%202021-04-29%2019-45-32.png)
